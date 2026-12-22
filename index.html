@@ -87,7 +87,7 @@
       "url": "https://tahabouhoun.github.io/",
       "name": "Taha Bouhoun",
       "dateCreated": "2026-10-01T00:00:00-07:00",
-      "dateModified": "2026-12-21T00:00:00-08:00",
+      "dateModified": "2026-12-22T00:00:00-08:00",
       "isPartOf": { "@id": "https://tahabouhoun.github.io/#website" },
       "mainEntity": { "@id": "https://tahabouhoun.github.io/#person" }
     },
@@ -248,6 +248,13 @@
       "@type": "SoftwareSourceCode",
       "name": "Modern Computational Statistics",
       "codeRepository": "https://github.com/Tahahaha7/Modern_Computational_Statistics",
+      "author": { "@id": "https://tahabouhoun.github.io/#person" }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Zellij by hand",
+      "url": "https://tahahaha7.github.io/patterns/",
+      "about": "The geometry of three zellij mosaics from the Tashfinia Madrasa in Tlemcen, Algeria",
       "author": { "@id": "https://tahabouhoun.github.io/#person" }
     }
   ]
@@ -489,6 +496,17 @@
   .project p { margin-top: 0.45rem; max-width: 52ch; }
   .project .format { margin-top: 0.35rem; font-size: 0.9rem; color: var(--slate); }
 
+  .geometry-group { grid-column: 1 / -1; }
+  @media (min-width: 861px) {
+    .geometry-group .project {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4rem;
+      align-items: center;
+    }
+    .geometry-group .fig { max-width: 26rem; margin-bottom: 0; }
+  }
+
   /* Writing and talks share one row layout: graphic, title, summary */
   .entry {
     display: grid;
@@ -682,7 +700,7 @@
   <section id="work" class="section wrap" aria-labelledby="work-title">
     <div class="section-head">
       <h2 id="work-title">Research and projects</h2>
-      <p class="section-intro">Reports, notebooks, and code, grouped by the two methods most of my work comes from. Each sketch shows the idea behind the project.</p>
+      <p class="section-intro">Reports, notebooks, code, and interactive studies, grouped by subject. Each sketch shows the idea behind the project.</p>
     </div>
 
     <div class="project-groups">
@@ -741,6 +759,52 @@
             <h4 class="title"><a href="https://github.com/Tahahaha7/Modern_Computational_Statistics">Modern Computational Statistics</a></h4>
             <p>Notebooks connecting probability theory and statistics through Bayesian inference, probabilistic graphical models, and Monte Carlo sampling.</p>
             <p class="format">GitHub repository</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="geometry-group" id="zellij">
+        <h3 class="pill">Geometry</h3>
+        <ul class="project-list">
+          <li class="project">
+            <svg class="fig" viewBox="0 0 302 96" role="img" aria-label="A petal and a kite are repeated eighteen times around a single dark star to make a 37-piece flower." stroke-linejoin="round">
+              <defs>
+                <polygon id="zj-petal" points="13.508,0 26.201,4.62 38.093,4.62 40.76,0 38.093,-4.62 26.201,-4.62"/>
+                <polygon id="zj-kite" points="13.508,0 26.201,-4.62 12.693,-4.62 9.1,-1.605"/>
+                <polygon id="zj-star" points="9.1,-1.605 12.693,-4.62 8.002,-4.62 10.348,-8.683 5.939,-7.078 6.754,-11.698 3.16,-8.683 2.346,-13.303 0,-9.24 -2.346,-13.303 -3.16,-8.683 -6.754,-11.698 -5.939,-7.078 -10.348,-8.683 -8.002,-4.62 -12.693,-4.62 -9.1,-1.605 -13.508,0 -9.1,1.605 -12.693,4.62 -8.002,4.62 -10.348,8.683 -5.939,7.078 -6.754,11.698 -3.16,8.683 -2.346,13.303 0,9.24 2.346,13.303 3.16,8.683 6.754,11.698 5.939,7.078 10.348,8.683 8.002,4.62 12.693,4.62 9.1,1.605 13.508,0" fill="var(--ink)"/>
+                <g id="zj-pair" stroke="var(--ink)" stroke-width="1.05">
+                  <use href="#zj-petal" fill="var(--wash)"/>
+                  <use href="#zj-kite" fill="var(--ochre)"/>
+                </g>
+                <g id="zj-guide" stroke="var(--rule)" stroke-width="0.95" fill="none">
+                  <use href="#zj-petal"/><use href="#zj-kite"/>
+                </g>
+              </defs>
+              <g transform="translate(38 48) rotate(-20)" stroke="var(--ink)" stroke-width=".67">
+                <g transform="translate(-57 -10) scale(2.1)">
+                  <rect x="13.508" y="-4.62" width="27.252" height="9.24" stroke="var(--slate)" stroke-dasharray="1.6 1.8" fill="none"/>
+                  <use href="#zj-petal" fill="var(--wash)"/>
+                </g>
+                <use href="#zj-kite" transform="translate(-40 23) scale(2.1)" fill="var(--ochre)"/>
+              </g>
+              <line class="thin" x1="74" y1="48" x2="89" y2="48" marker-end="url(#fig-arrow)"/>
+              <g transform="translate(141 48)">
+                <circle r="41" fill="none" stroke="var(--mist)" stroke-dasharray="2 3"/>
+                <use href="#zj-guide" transform="rotate(-140)"/><use href="#zj-guide" transform="rotate(-160)"/><use href="#zj-guide" transform="rotate(-180)"/><use href="#zj-guide" transform="rotate(-200)"/><use href="#zj-guide" transform="rotate(-220)"/><use href="#zj-guide" transform="rotate(-240)"/><use href="#zj-guide" transform="rotate(-260)"/><use href="#zj-guide" transform="rotate(-280)"/><use href="#zj-guide" transform="rotate(-300)"/><use href="#zj-guide" transform="rotate(-320)"/><use href="#zj-guide" transform="rotate(-340)"/>
+                <use href="#zj-pair" transform="rotate(0)"/><use href="#zj-pair" transform="rotate(-20)"/><use href="#zj-pair" transform="rotate(-40)"/><use href="#zj-pair" transform="rotate(-60)"/><use href="#zj-pair" transform="rotate(-80)"/><use href="#zj-pair" transform="rotate(-100)"/><use href="#zj-pair" transform="rotate(-120)"/>
+                <use href="#zj-star"/>
+              </g>
+              <line class="thin" x1="192" y1="48" x2="207" y2="48" marker-end="url(#fig-arrow)"/>
+              <g transform="translate(256 48)">
+                <use href="#zj-pair" transform="rotate(0)"/><use href="#zj-pair" transform="rotate(-20)"/><use href="#zj-pair" transform="rotate(-40)"/><use href="#zj-pair" transform="rotate(-60)"/><use href="#zj-pair" transform="rotate(-80)"/><use href="#zj-pair" transform="rotate(-100)"/><use href="#zj-pair" transform="rotate(-120)"/><use href="#zj-pair" transform="rotate(-140)"/><use href="#zj-pair" transform="rotate(-160)"/><use href="#zj-pair" transform="rotate(-180)"/><use href="#zj-pair" transform="rotate(-200)"/><use href="#zj-pair" transform="rotate(-220)"/><use href="#zj-pair" transform="rotate(-240)"/><use href="#zj-pair" transform="rotate(-260)"/><use href="#zj-pair" transform="rotate(-280)"/><use href="#zj-pair" transform="rotate(-300)"/><use href="#zj-pair" transform="rotate(-320)"/><use href="#zj-pair" transform="rotate(-340)"/>
+                <use href="#zj-star"/>
+              </g>
+            </svg>
+            <div>
+              <h4 class="title"><a href="https://tahahaha7.github.io/patterns/">Zellij by hand</a></h4>
+              <p>How do 37 tiles fit into a single flower? I reconstructed three mosaics from a watercolor of the Tashfinia Madrasa in Tlemcen, Algeria. Scroll to see how an artisan could lay them tile by tile.</p>
+              <p class="format">Interactive reconstruction</p>
+            </div>
           </li>
         </ul>
       </div>
